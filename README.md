@@ -72,14 +72,15 @@ Layer 2 covers word order inside a sentence. Open with the known, close on the
 news, one job per sentence.
 
 Layer 3 covers the shape of a sentence. Subject beside its verb, actor as the
-subject, no fronted qualifiers, positive phrasing, articles left in.
+subject, no fronted qualifiers, positive phrasing, plain words.
 
 Formatting comes last, and the demotion is deliberate. Bold gives a real but
 small benefit, and it stops working entirely when the reader is new to the
 subject. Ordering does the work that bolding gets credit for.
 
-A precedence section handles collisions with terse modes, which ask for dropped
-articles and fragments. Those save a few tokens and cost a re-read.
+A precedence section puts your instruction first. The rules shape the writing
+inside whatever you ask for, and they leave quoted text and text you paste
+untouched.
 
 ## Why the rules are ordered this way
 
@@ -104,7 +105,3 @@ explains something unfamiliar.
 - "The relationship between mind wandering and reading comprehension: a meta-analysis", 2023. Pooled correlation of -0.21 across 73 coefficients, 25 papers, 3,926 participants. Text length did not moderate the relationship.
 - "Metacognitive scaffolding for digital reading and mind-wandering in adults with and without ADHD", 2024. 210 adults, about half with ADHD. Scaffolding at reading-stage boundaries closed the comprehension gap between groups. Read at abstract level.
 - "Sustained attention plays a critical role in reading comprehension of adults with and without ADHD", *Learning and Individual Differences*, 2023. Groups did not differ in short-term memory or vocabulary; sustained attention was the only predictor of comprehension. Read at abstract level.
-
-## Licence
-
-MIT.

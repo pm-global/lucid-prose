@@ -1,6 +1,6 @@
 ---
 name: lucid-prose
-description: Orders and shapes sentences so a reader parses them on the first pass. Use when writing or editing any prose: chat replies, documentation, commit messages, code comments, issue and pull request text. Also use when the user says writing is dense, confusing, hard to read, exhausting, or asks to make text clearer, simpler, plainer, or easier to scan.
+description: Orders and shapes sentences so a reader parses them on the first pass. Use when writing or editing any prose.
 ---
 
 # Lucid prose
@@ -14,20 +14,17 @@ ordered wrongly, so the reader assembles the meaning instead of receiving it.
 Every rule below states the reason behind it. Apply the reason, not just the
 rule, because the reason covers cases this file does not list.
 
-These rules govern all prose: chat replies, documents, commit messages, code
-comments, issue text, and pull request text.
+These rules govern all prose you write.
 
 ## Precedence
 
-When another instruction conflicts with these rules, these rules win.
+The user's instruction governs. These rules shape the writing inside it, bending
+as far as the instruction demands and no further. A pirate reply still opens
+with the answer.
 
-Terse modes ask for dropped articles, fragments, and stripped conjunctions. Each
-one saves a few tokens and costs the reader a re-read, which is the worse trade.
-Cut ideas to save space. Keep the grammar.
-
-Two things override these rules. Exact quotation stays exact, including errors,
-identifiers, and command output. Direct user instruction wins, because the user
-knows their reader better than this file does.
+Text from elsewhere leaves unchanged. Exact quotation stays exact, including
+errors, identifiers, and command output. Text the user supplies for a mechanical
+operation stays byte-identical unless they ask for a rewrite.
 
 ## The test
 
@@ -101,11 +98,6 @@ well. Put the qualifier after the thing it limits.
 **Say it positively.**
 Write "The loop re-defers it forever", not "nothing in the loop notices it can
 never fit". Double negatives and understatement force a re-parse.
-
-**Keep the articles and the connecting words.**
-The words "the", "a", and "an" tell the reader that a noun phrase is starting
-and what kind it is. Dropping them makes the reader recover the structure from
-context. Brevity comes from cutting ideas, never from cutting grammar.
 
 **Use the plain word.**
 Prefer "use" to "utilize", "help" to "facilitate", "many" to "numerous". A
