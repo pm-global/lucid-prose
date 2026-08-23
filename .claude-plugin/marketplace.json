@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lucid-prose",
+  "description": "Rules that make agent writing parseable on the first read.",
+  "plugins": [
+    {
+      "name": "lucid-prose",
+      "description": "Orders and shapes sentences so a reader parses them on the first pass. Rules drawn from reading research.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

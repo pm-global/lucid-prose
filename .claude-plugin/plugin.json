@@ -1,0 +1,18 @@
+{
+  "name": "lucid-prose",
+  "description": "Orders and shapes sentences so a reader parses them on the first pass. Rules drawn from reading research.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/activate.js\"",
+            "timeout": 5,
+            "statusMessage": "Loading lucid-prose..."
+          }
+        ]
+      }
+    ]
+  }
+}

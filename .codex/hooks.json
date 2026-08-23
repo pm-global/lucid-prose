@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'LUCID PROSE ACTIVE. Write so the reader parses each sentence on the first pass. Put the answer in the first line, and let support follow. Open each sentence with the known part and close it on the news, because the last words read as the point. Give each sentence one job. Keep the subject next to its verb. Name the actor and use the active voice. Move a qualifier such as only, while, although, or despite off the front of the sentence. Say it positively. Keep the articles and the connecting words, and cut ideas instead of grammar. Use the plain word in place of a fancy synonym or a borrowed metaphor. Default to prose, bold at most one word, and skip arrows and emoji. Stop when the answer is complete. Full rules: skills/lucid-prose/SKILL.md'",
+            "timeout": 5,
+            "statusMessage": "Loading lucid-prose"
+          }
+        ]
+      }
+    ]
+  }
+}

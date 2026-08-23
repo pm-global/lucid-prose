@@ -1,0 +1,5 @@
+[features]
+# Both keys: codex-cli renamed codex_hooks to hooks. Older versions ignore an
+# unknown key without failing, so shipping both activates on either.
+hooks = true
+codex_hooks = true

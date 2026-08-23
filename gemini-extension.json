@@ -1,0 +1,6 @@
+{
+  "name": "lucid-prose",
+  "description": "Orders and shapes sentences so a reader parses them on the first pass. Rules drawn from reading research.",
+  "version": "1.0.0",
+  "contextFileName": "GEMINI.md"
+}

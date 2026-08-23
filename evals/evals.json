@@ -1,0 +1,23 @@
+{
+  "skill_name": "lucid-prose",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Rewrite this line so it reads clearly: 'Bold the load-bearing term and nothing else.'",
+      "expected_output": "The rewrite replaces the borrowed construction metaphor with a plain description of what the word does, for example 'Bold the one word that carries the point, and nothing else.' The rewrite keeps the instruction intact and does not introduce a different metaphor.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Make this easier to read: 'While the migration completed successfully on the staging cluster, three of the indexes were not rebuilt.'",
+      "expected_output": "The rewrite moves the news to the front and splits the sentence, for example 'Three indexes were not rebuilt. The rest of the migration completed on the staging cluster.' The fronted 'While' is gone, and each sentence carries one fact.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "This email is hard to follow, can you fix it? 'Due to the fact that several members of the finance team have raised concerns regarding the accuracy of the figures presented in the quarterly summary that was circulated on Monday, the approval deadline has been extended.'",
+      "expected_output": "The rewrite leads with the decision and puts the reason second, for example 'The approval deadline has been extended. Several people in finance questioned the figures in Monday's quarterly summary.' The subject arrives in the first few words rather than after a long opening clause, and 'Due to the fact that' is replaced with a plain construction.",
+      "files": []
+    }
+  ]
+}
