@@ -1,8 +1,7 @@
 # Backlog
 
-Six pieces of work, settled in a design session on 22 August 2026. Each entry is
-written in issue shape so it ports to GitHub Issues once this directory becomes
-a repository.
+Seven pieces of work, settled in a design session on 22 August 2026. Each entry
+is written in issue shape so it ports to GitHub Issues with `gh issue create`.
 
 The decisions behind them appear under "Settled decisions" at the end of this
 file. Read that section first if an item looks arbitrary.
@@ -127,6 +126,20 @@ The badge setting and the file that holds it.
 
 The token cost of always-on activation, which the README already states and
 which the skill description should stay clear of.
+
+## 7. Add a license
+
+The repository is public and carries no `LICENSE` file, so nobody can safely
+reuse the skill. Default copyright leaves a careful reader with no permission to
+copy, modify, or redistribute it.
+
+Add the license file, and set the `license` field in the `SKILL.md` frontmatter
+to match. The Agent Skills specification defines that field and recommends a
+short value: a license name, or the name of a bundled license file.
+
+Caveman is worth a look here, because it ships both `LICENSE` and `LICENSE.BSL`
+with a `LICENSING.md` explaining which applies where. A skill this size needs
+one file and one word.
 
 ---
 
